@@ -630,5 +630,13 @@
     "piratesLosses": 80,
     "postseasonProbability": 0,
     "divisionWinProbability": 0
+  },
+  {
+    "date": "2026-11-28",
+    "generatedAt": "2026-11-29T08:12:40.443Z",
+    "piratesWins": 82,
+    "piratesLosses": 80,
+    "postseasonProbability": 0,
+    "divisionWinProbability": 0
   }
 ]
