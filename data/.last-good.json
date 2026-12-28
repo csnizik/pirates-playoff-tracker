@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T08:11:12.402Z",
+  "generatedAt": "2026-12-28T08:14:03.590Z",
   "season": 2026,
-  "asOfDate": "2026-12-26",
+  "asOfDate": "2026-12-27",
   "mode": "ELIMINATED",
   "pirates": {
     "teamId": 134,
@@ -23,7 +23,7 @@
     "eliminatedPostseason": true
   },
   "scoreboard": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "results": []
   },
   "nlWildCard": {
@@ -1268,7 +1268,7 @@
     }
   ],
   "simulation": {
-    "seed": 1162619110,
+    "seed": 1162619111,
     "iterations": 25000,
     "postseasonProbability": 0,
     "divisionWinProbability": 0,
